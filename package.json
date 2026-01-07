@@ -6,6 +6,6 @@
 	"author": "Dmitry Sharabin <dmitrysharabin@gmail.com>",
 	"license": "MIT",
 	"dependencies": {
-		"carbone": "^1.2.1"
+		"carbone": "^3.5.6"
 	}
 }
